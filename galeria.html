@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Depoimentos de Clientes | João Gabriel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#000000,#0d1b2a,#1d3557);
+    color:white;
+    min-height:100vh;
+}
+
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    color:#00a8ff;
+    font-size:2rem;
+}
+
+header p{
+    color:#ccc;
+    margin-top:10px;
+}
+
+.galeria{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(0,168,255,0.3);
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px rgba(0,168,255,.4);
+}
+
+.card img{
+    width:100%;
+    display:block;
+}
+
+.card p{
+    padding:15px;
+    text-align:center;
+    color:#ddd;
+}
+
+.botao{
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.botao a{
+    text-decoration:none;
+    background:#00a8ff;
+    color:black;
+    font-weight:600;
+    padding:15px 30px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.botao a:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#888;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Depoimentos de Clientes</h1>
+    <p>Confira alguns resultados e feedbacks dos nossos atendimentos.</p>
+</header>
+
+<section class="galeria">
+
+    <div class="card">
+        <img src="Depoimento1.jpeg" alt="Depoimento 1">
+        <p>Recuperação de conta Instagram.</p>
+    </div>
+
+    <div class="card">
+        <img src="Depoimento2.jpeg" alt="Depoimento 2">
+        <p>Suporte técnico realizado com sucesso.</p>
+    </div>
+
+    <div class="card">
+        <img src="depoimento3.jpeg" alt="Depoimento 3">
+        <p>Proteção digital e autenticação em 2 fatores.</p>
+    </div>
+
+    <div class="card">
+        <img src="depoimento4.jpeg" alt="Depoimento 4">
+        <p>Assessoria digital personalizada.</p>
+    </div>
+
+    <div class="card">
+        <img src="depoimento5.jpeg" alt="Depoimento 5">
+        <p>Recuperação de acesso GOV.</p>
+    </div>
+
+    <div class="card">
+        <img src="depoimento6.jpeg" alt="Depoimento 6">
+        <p>Cliente satisfeito com o atendimento.</p>
+    </div>
+    
+ <div class="card">
+        <img src="depoimento7.jpeg" alt="Depoimento 7">
+        <p>Cliente satisfeito com o atendimento.</p>
+    </div>
+    
+</section>
+
+<div class="botao">
+    <a href="index.html">⬅ Voltar para o início</a>
+</div>
+
+
+<script>
+
+const imagens = document.querySelectorAll('.galeria img');
+
+imagens.forEach(img => {
+
+    img.addEventListener('click', () => {
+
+        const janela = window.open("");
+
+        janela.document.write(`
+            <img src="${img.src}"
+                 style="
+                 width:100%;
+                 height:100vh;
+                 object-fit:contain;
+                 background:black;">
+        `);
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
+<footer>
+    © 2026 João Gabriel • Soluções Digitais
+</footer>
+
+</body>
+</html>
